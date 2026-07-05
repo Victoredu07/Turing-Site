@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eeeeee;
+    color:#333;
+}
+
+.topo{
+    width:100%;
+    height:70px;
+    background:#1b1b1b;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 70px;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    border-bottom:4px solid #53b7c8;
+}
+
+.logo{
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.menu{
+    list-style-position:outside;
+    display:flexbox;
+    gap:35px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#53b7c8;
+}
+
+.banner{
+    background-image:url("https://blog.uniube.br/hubfs/Imported_Blog_Media/Conhe%C3%A7a-%C3%A1rea-de-Ci%C3%AAncia-da-Computa%C3%A7%C3%A3o.jpg");
+    background-size:cover;
+    background-position:center;
+    height:250px;
+    margin-top:73px;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-left:80px;
+}
+
+.overlay h1{
+    color:white;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    color:white;
+    font-size:24px;
+    max-width:700px;
+}
+
+main{
+    width:900px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+section{
+    margin-bottom:60px;
+}
+
+h2{
+    color:#003366;
+    font-size:32px;
+    margin-bottom:20px;
+    border-bottom:3px solid #003366;
+    padding-bottom:10px;
+}
+
+img{
+    display:block;
+    width:100%;
+    max-width:700px;
+    margin:30px auto;
+    border-radius:8px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+    text-align:justify;
+    margin-bottom:15px;
+}
+
+@media(max-width:950px){
+
+    .topo{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+    }
+
+    .menu{
+        margin-top:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .banner{
+        margin-top:120px;
+    }
+
+    .overlay{
+        padding:30px;
+    }
+
+    .overlay h1{
+        font-size:40px;
+    }
+
+    .overlay p{
+        font-size:18px;
+    }
+
+    main{
+        width:95%;
+        padding:25px;
+    }
+
+}
